@@ -1,0 +1,11 @@
+Origin: TQM - Mos  ™
+Label: TQM - Mos  ™
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
+Components: main
+Description: Kho Lưu Trữ Tinh Chỉnh Tốt Nhất 🤩
+MD5Sum:
+ 85d7b5a2a7348c6a793a8a6f85792611 21486 Packages
+ c02ec63f930a7332c494ce530cb35007 4790 Packages.bz2
